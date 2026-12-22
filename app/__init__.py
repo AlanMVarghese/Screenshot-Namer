@@ -1,0 +1,1 @@
+"""Screenshot Namer desktop utility."""
